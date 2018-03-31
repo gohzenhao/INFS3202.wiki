@@ -2,7 +2,7 @@
 ### Bootstrapping Application
 Webroot: /public 
 
-Use <?php echo WEBROOT; ?> to retrieve the webroot from within views
+Use \<?php echo WEBROOT; ?\> to retrieve the webroot from within views
 
 Entry point for the whole application: /public/index.php
 
