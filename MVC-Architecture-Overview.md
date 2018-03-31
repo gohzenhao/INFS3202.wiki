@@ -1,8 +1,12 @@
 ##  PHP MVC architecture
 Webroot: /public 
+
 Use <?php echo WEBROOT; ?> to retrieve the webroot from within views
+
 Entry point for the whole application: /public/index.php
+
 The index/php file will require all the components from /app/bootstrap.php which will load all necessary libraries and helpers
+
 Index.php file will then create a new Router object which will handle all URL rerouting requests (see below)
 
 URL rerouting - url will look similar to: "http://localhost/infs3202project" then any other sections appended form the url request separated by '/': /$1/$2/$3 where $1 = controller (located in /app/controllers) $2 = method (function contained in controller object) $3 onwards = parameters to method
