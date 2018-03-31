@@ -1,7 +1,7 @@
-/root
-    .gitignore
-    .htaccess
-    READEME.md
-    /app
-    /public
+/root\n
+\t.gitignore
+\t.htaccess
+\tREADEME.md
+\t/app
+\t/public
     
