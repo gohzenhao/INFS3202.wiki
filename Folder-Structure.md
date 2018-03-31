@@ -1,13 +1,14 @@
-/root\n
-t.gitignore
-\t.htaccess
-\tREADEME.md
-\t/app
-\t/public
-    
 ```
-> Job
-    > Tasks
+/root
+   .gitignore
+   .htaccess
+   READEME.md
+   /app
+   /public
+``` 
+```
+> root
+    > /app
         > 1
         > 2
 ```
