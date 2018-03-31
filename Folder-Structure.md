@@ -7,12 +7,8 @@
       .htaccess
       bootstrap.php
       /config
-          config.php
       /controllers
       /core
-          Controller.php
-          Database.php
-          Router.php
       /helpers
       /models
       /views
