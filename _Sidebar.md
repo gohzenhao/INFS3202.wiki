@@ -2,6 +2,6 @@
 - [[Home]]
 
 # Design Docs
-- [[Architecture Overview]]
+- [[MVC Architecture Overview]]
 
 # Features
