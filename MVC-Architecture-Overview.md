@@ -15,9 +15,9 @@ index.php file will then create a new Router object which will handle all URL re
 URL rerouting 
 - url will look similar to: "http://localhost/infs3202project", then any other sections appended form the url request separated by '/'
 - /$1/$2/$3 
-* $1 = controller (located in /app/controllers) 
-* $2 = method (function contained in controller object) 
-* $3 onwards = parameters to method
+  * $1 = controller (located in /app/controllers) 
+  * $2 = method (function contained in controller object) 
+  * $3 onwards = parameters to method
 
 bootstrap.php 
 - will load /app/config/config.php which defines all global variables for db connection, and root and url paths 
