@@ -4,11 +4,20 @@
    .htaccess
    READEME.md
    /app
+     .htaccess
+     bootstrap.php
+     /config
+     /controllers
+     /helpers
+     /core
+     /models
+     /views
    /public
+     .htaccess
+     index.php
+     /css
+     /img
+     /js
+     /vendor
+
 ``` 
-```
-> root
-    > /app
-        > 1
-        > 2
-```
