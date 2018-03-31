@@ -8,8 +8,8 @@
      bootstrap.php
      /config
      /controllers
-     /helpers
      /core
+     /helpers
      /models
      /views
    /public
